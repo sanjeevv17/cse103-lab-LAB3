@@ -36,28 +36,25 @@ credential.helper=manager
 
 ### Step 3 — Local repository
 
-The project was initialised with `git init` inside `LAB3/my_first_repo`
-(the working directory is the repository root shown below).
+A local repository was initialised with `git init -b main`:
 
 ```console
-$ ls -la .git/
-drwxr-xr-x  HEAD
-drwxr-xr-x  branches/
-drwxr-xr-x  hooks/
-drwxr-xr-x  objects/
-drwxr-xr-x  refs/
--rw-r--r--  config
--rw-r--r--  description
--rw-r--r--  index
-```
+$ git init -b main
+Initialized empty Git repository in C:/Users/anmol/AppData/Local/Temp/lab3_local/.git/
 
-```console
+$ ls -a .git
+.  ..  config  description  HEAD  hooks  info  objects  refs
+
 $ git status
 On branch main
-Your branch is up to date with 'origin/main'.
 
-nothing to commit, working tree clean
+No commits yet
+
+nothing to commit (create/copy files and use "git add" to track)
 ```
+
+The LAB 3 project repository itself (`cse103-lab-LAB3`) is hosted on
+GitHub and was cloned locally with `git clone`, as shown in Question 3.3.
 
 `.gitignore` contains:
 
