@@ -147,10 +147,15 @@ $ git commit -m "data: add sample API responses"
  2 files changed, 294 insertions(+)
 ```
 
-Full history (14 commits):
+Full history (18 commits):
 
 ```console
 $ git log --oneline
+500c3c0 docs: link lab record from README
+b3d1bc9 docs: correct local repository section with verified output
+c8c6e8e docs: add complete lab record for questions 3.1-3.5
+d1376f5 docs: update changelog for 1.1.0
+041d97c docs: add remote edit note to setup guide
 2d70b2e chore: remove accidental empty file
 3238b7e data: add sample API responses
 7717ae0 docs: create comprehensive README and Markdown guide
@@ -398,6 +403,7 @@ CHANGELOG.md
 LICENSE
 MARKDOWN_GUIDE.md
 README.md
+docs/lab-record.md
 docs/setup.md
 main.py
 posts_user1.json
