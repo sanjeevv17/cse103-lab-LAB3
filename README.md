@@ -13,6 +13,8 @@ K.R. Mangalam University, Gurugram.
 **Student:** Sanjeev Yadav (Roll No. 2601010320)
 **Programme:** B.Tech CSE (Core), Batch 2026–2030
 
+📄 **Full lab record (Q3.1–Q3.5):** [docs/lab-record.md](docs/lab-record.md)
+
 ## Repository Structure
 
 ```text
