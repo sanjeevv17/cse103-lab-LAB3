@@ -30,6 +30,7 @@ cse103-lab-LAB3/
 |   +-- test_main.py        # Placeholder unit test
 +-- docs/
 |   +-- setup.md            # Setup guide
+|   +-- lab-record.md       # Full lab record (Q3.1-Q3.5)
 +-- requirements.txt
 +-- LICENSE
 +-- .gitignore
